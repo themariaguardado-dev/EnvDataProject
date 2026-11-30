@@ -1,0 +1,13 @@
+
+# GoPro video and thumbnail files
+*.[mM][pP]4
+*.[lL][rR][vV]
+*.[tT][hH][mM]
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+DATA/raw/GoProImages/
