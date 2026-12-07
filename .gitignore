@@ -1,3 +1,5 @@
+# Unnecessary GoPro directory
+/DATA/raw/GoProImages/
 
 # GoPro video and thumbnail files
 *.[mM][pP]4
@@ -10,4 +12,8 @@
 # Python cache
 __pycache__/
 
-DATA/raw/GoProImages/
+# MATLAB autosave files
+*.asv
+
+# Temporary Excel files
+~$*
